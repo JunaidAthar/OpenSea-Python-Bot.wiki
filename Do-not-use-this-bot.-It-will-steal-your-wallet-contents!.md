@@ -1,0 +1,1 @@
+Do not use this bot. It will steal your wallet contents!
